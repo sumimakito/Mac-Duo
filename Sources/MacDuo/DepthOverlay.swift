@@ -142,7 +142,7 @@ final class DepthOverlay {
         window.isReleasedWhenClosed = false
         window.level = .normal
         window.alphaValue = 0.004
-        window.collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle]
+        window.collectionBehavior = [.canJoinAllSpaces, .transient, .ignoresCycle]
         window.orderFrontRegardless()
         presenceWindow = window
     }
